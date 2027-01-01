@@ -2,6 +2,14 @@
 
 Base conferida em **20/11/2026**, com ampliação em **22/11/2026**, a partir de fontes oficiais. Cada plano mantém sua própria data; adicionar novos planos não revalida os antigos. Seleção solicitada pelo responsável, sem ranking de popularidade. Nenhuma contratação foi realizada. Login e aprovação individuais continuam no fornecedor.
 
+## Ampliação de 01/01/2027
+
+| Serviço / opção | Registro no Main | Fontes oficiais |
+| --- | --- | --- |
+| JustMac.app · código STUDENT10 | Promoção geral, não benefício estudantil: qualquer pessoa a partir de 18 anos que está aprendendo a programar, sem comprovação de vínculo. 10% em um único pagamento; preços em USD (MacBook Air M1: US$ 9 por 1 dia ou US$ 31,50 por 7 dias com o código). Renovação automática ativada por padrão ao preço cheio (US$ 35 por 7 dias no MacBook Air M1); arquivos apagados de forma permanente uma hora após o fim do aluguel | [Oferta e perguntas](https://justmac.app/pt/mac-for-students), [preços](https://justmac.app/pt/prices), [termos](https://justmac.app/en/terms) |
+
+Sugerido pelo responsável do JustMac.app na issue #1 e tratado como promoção geral, como o teste do Canva Pro. Consulta documental nas páginas oficiais em 01/01/2027; nenhuma contratação foi feita. A página não cita restrição de país nem impostos. Com esta entrada, o catálogo passa a ter **13 serviços e 16 opções**.
+
 ## Ampliação de 22/11/2026
 
 | Serviço / opção | Registro no Main | Fontes oficiais |
