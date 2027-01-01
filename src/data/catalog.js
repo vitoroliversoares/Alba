@@ -1,6 +1,7 @@
 // Cada plano preserva sua própria data. A constante exportada indica a revisão mais recente.
 const INITIAL_VERIFIED_AT = '2026-11-20';
-export const VERIFIED_AT = '2026-11-22';
+const NOVEMBER_EXPANSION_AT = '2026-11-22';
+export const VERIFIED_AT = '2027-01-01';
 export const FAVORITES_KEY = 'revista-campus:prototype:favorites:v1';
 export const OFFER_KINDS = {
   free: { label: 'Gratuito', hint: 'Benefício sem mensalidade para quem se qualifica' },
@@ -186,7 +187,7 @@ export const SERVICES = [
       renewal: 'Compromisso de 12 meses. Com renovação automática ativa, o valor de referência após o primeiro ano é R$ 139/mês no anual cobrado mensalmente, sujeito a alteração. Cancelar antes do fim pode gerar cobrança; confira os termos brasileiros.',
       redeemBy: '2026-11-27',
       steps: ['Abra a oferta individual para estudantes e confirme a promoção na sua conta.', 'Valide sua elegibilidade no fluxo da Adobe.', 'Confira o contrato de 12 meses, a renovação e as condições de cancelamento antes de pagar.'],
-      officialUrl: 'https://www.adobe.com/br/creativecloud/buy/students.html', verifiedAt: VERIFIED_AT,
+      officialUrl: 'https://www.adobe.com/br/creativecloud/buy/students.html', verifiedAt: NOVEMBER_EXPANSION_AT,
       sources: [source('Oferta brasileira para estudantes', 'https://www.adobe.com/br/education/students/creativecloud.html'), source('Termos da campanha até 27/11/2026', 'https://www.adobe.com/br/offer-terms/ste-special-offer.html'), source('Assinatura e cancelamento no Brasil', 'https://www.adobe.com/br/legal/subscription-terms.html')],
     }],
   },
@@ -204,7 +205,7 @@ export const SERVICES = [
         eligibility: 'Matrícula em instituição de ensino superior aceita pela SheerID. Brasil consta na lista oficial de países; a aprovação depende do vínculo verificado.',
         renewal: 'Até quatro anos consecutivos, com reverificação anual. A assinatura é paga; confira a cobrança recorrente e eventual teste no resgate. Se já assina YouTube, siga as orientações oficiais de mudança de plano.',
         steps: ['Abra a página Premium estudantil no navegador do celular ou computador.', 'Verifique a matrícula com a SheerID.', 'Confira preço, cobrança e assinaturas que você já possui antes de concluir.'],
-        officialUrl: 'https://www.youtube.com/premium/student/inapp', verifiedAt: VERIFIED_AT,
+        officialUrl: 'https://www.youtube.com/premium/student/inapp', verifiedAt: NOVEMBER_EXPANSION_AT,
         sources: [source('Elegibilidade, países e renovação', 'https://support.google.com/youtube/answer/9158808?hl=pt-br')],
       },
       {
@@ -214,7 +215,7 @@ export const SERVICES = [
         eligibility: 'Estudantes de ensino superior aprovados pela SheerID em instituição elegível no Brasil.',
         renewal: 'Revalidação anual por até quatro anos consecutivos. Confira valor, cobrança e eventual avaliação na conta; não acumule com outro plano que já inclua Music Premium.',
         steps: ['Abra a página Music Premium estudantil pelo navegador.', 'Conclua a verificação acadêmica na SheerID.', 'Revise o preço e a recorrência antes de confirmar.'],
-        officialUrl: 'https://www.youtube.com/musicpremium/student/inapp', verifiedAt: VERIFIED_AT,
+        officialUrl: 'https://www.youtube.com/musicpremium/student/inapp', verifiedAt: NOVEMBER_EXPANSION_AT,
         sources: [source('Planos individuais para estudantes', 'https://support.google.com/youtube/answer/9158808?hl=pt-br')],
       },
     ],
@@ -232,7 +233,7 @@ export const SERVICES = [
       eligibility: 'Estudantes de programas credenciados de longa duração, em tempo integral. Confirme a duração mínima no formulário; cursos curtos e bootcamps não qualificam. Use e-mail acadêmico aceito, ISIC ou GitHub Student Developer Pack, conforme o fluxo.',
       renewal: 'Licença de um ano, renovável enquanto elegível. Uso apenas educacional e não comercial: não cobre emprego, estágio ou trabalho freelance. A instituição e o vínculo são avaliados pela JetBrains.',
       steps: ['Abra a página brasileira do Student Pack e solicite a licença individual.', 'Escolha uma forma aceita de verificação e comprove o vínculo diretamente na JetBrains.', 'Ative as ferramentas na sua conta e renove pelo link oferecido antes do vencimento.'],
-      officialUrl: 'https://www.jetbrains.com/pt-br/academy/student-pack/', verifiedAt: VERIFIED_AT,
+      officialUrl: 'https://www.jetbrains.com/pt-br/academy/student-pack/', verifiedAt: NOVEMBER_EXPANSION_AT,
       sources: [source('Student Pack e limites de uso', 'https://www.jetbrains.com/pt-br/academy/student-pack/'), source('Elegibilidade individual', 'https://sales.jetbrains.com/hc/en-gb/articles/11557849416594-Who-is-eligible-for-free-individual-educational-licenses'), source('Restrições para cursos curtos', 'https://sales.jetbrains.com/hc/en-gb/articles/11557859965074-I-am-a-student-in-an-online-course-bootcamp-training-class-or-similar-program-Am-I-eligible-for-a-free-license'), source('Renovação anual', 'https://sales.jetbrains.com/hc/pt-br/articles/11564534574994-Como-renovar-minha-licen%C3%A7a-educacional-gratuita-por-mais-um-ano')],
     }],
   },
@@ -249,8 +250,26 @@ export const SERVICES = [
       eligibility: 'Universitários com vínculo atual, instituição aceita e e-mail acadêmico compatível. A verificação é feita pela SheerID; no Brasil, há também uma rota documentada pela RNP/CAFe para pessoas elegíveis.',
       renewal: 'Acesso sujeito a reverificação. Confira o vencimento na conta e renove a comprovação enquanto elegível. Ao perder o status Education, a equipe volta ao Starter e a edição pode ser limitada. A IA tem cota mensal, não é ilimitada.',
       steps: ['Entre no Figma com o e-mail acadêmico e abra a solicitação Education.', 'Selecione Higher Ed e Student e informe dados reais de matrícula e conclusão prevista.', 'Conclua a verificação SheerID e, se oferecida, a autenticação pela sua instituição.', 'Crie ou atualize uma equipe para Education e confira a vigência na conta.'],
-      officialUrl: 'https://www.figma.com/education/apply', verifiedAt: VERIFIED_AT,
+      officialUrl: 'https://www.figma.com/education/apply', verifiedAt: NOVEMBER_EXPANSION_AT,
       sources: [source('Figma Education e requisitos', 'https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education'), source('Acesso gratuito no Brasil via RNP/CAFe', 'https://www.rnpmais.rnp.br/figma'), source('Gratuidade e FAQ de preços', 'https://www.figma.com/pt-br/pricing-faq/'), source('Cotas de IA do Education', 'https://help.figma.com/hc/en-us/articles/37611757713431-AI-credits-on-the-Education-plan'), source('Orientação do suporte sobre uso não comercial', 'https://forum.figma.com/report-a-problem-6/licensing-question-about-figma-education-plan-56050')],
+    }],
+  },
+  {
+    id: 'justmac', name: 'JustMac.app', subtitle: 'Um Mac real no navegador para programar para iOS',
+    topics: ['estudo'], tone: 'sage', image: 'campus.png',
+    imageAlt: 'Ilustração de um campus entre árvores e caminhos.',
+    description: 'Alugue um Mac por dia ou por semana e use no navegador para compilar e enviar apps iOS com o Xcode, sem ter um Mac.',
+    keywords: 'mac macos xcode ios iphone app store programação desenvolvedor aluguel nuvem',
+    offers: [{
+      id: 'justmac-student10', title: 'Código STUDENT10 · 10% em um pagamento', kind: 'discount', scope: 'general',
+      summary: 'Promoção geral: o código vale para qualquer pessoa a partir de 18 anos que está aprendendo a programar, sem comprovação de vínculo estudantil. Não é um benefício exclusivo para estudantes.',
+      price: 'A partir de US$ 9 por 1 dia ou US$ 31,50 por 7 dias (MacBook Air M1, já com 10% de desconto), em dólares americanos',
+      renewalPrice: { amount: 35, currency: 'USD', interval: 'week' },
+      eligibility: 'Pessoas a partir de 18 anos que estão aprendendo a programar: na faculdade, em bootcamp ou por conta própria. Não é preciso e-mail .edu nem carteirinha; o pagamento é feito online em USD.',
+      renewal: 'Atenção: a renovação automática vem ativada e cobra o preço cheio (no MacBook Air M1, US$ 31,50 por 7 dias renova a US$ 35). Desmarque a renovação automática para pagar uma vez. Uma hora após o fim do aluguel, os arquivos são apagados de forma permanente: envie seu projeto ao GitHub antes.',
+      steps: ['Abra a página oficial e escolha o modelo de Mac e o período.', 'Digite o código STUDENT10 no pagamento e confira o valor final em USD.', 'Desmarque a renovação automática se quiser pagar uma vez só e salve seus arquivos antes do fim do aluguel.'],
+      officialUrl: 'https://justmac.app/pt/mac-for-students', verifiedAt: VERIFIED_AT,
+      sources: [source('Oferta STUDENT10 e perguntas frequentes', 'https://justmac.app/pt/mac-for-students'), source('Preços em USD', 'https://justmac.app/pt/prices'), source('Termos de aluguel', 'https://justmac.app/en/terms')],
     }],
   },
 ];
