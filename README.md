@@ -35,13 +35,13 @@ A experiência usa papel creme, verde profundo, títulos em Fraunces, ilustraç�
 
 ## O que já está por aqui
 
-**12 serviços · 15 opções de acesso individual · Brasil**
+**13 serviços · 16 opções de acesso individual · Brasil**
 
-GitHub, Google, Notion, Canva, Spotify, Apple Music, Microsoft, Autodesk, Adobe, YouTube, JetBrains e Figma.
+GitHub, Google, Notion, Canva, Spotify, Apple Music, Microsoft, Autodesk, Adobe, YouTube, JetBrains, Figma e JustMac.app.
 
-As ofertas incluem licenças gratuitas, assinaturas com preço estudantil e testes. O teste do Canva Pro é identificado como **promoção geral**, acessível também a universitários elegíveis. Não é apresentado como desconto exclusivo para estudantes.
+As ofertas incluem licenças gratuitas, assinaturas com preço estudantil e testes. O teste do Canva Pro e o código STUDENT10 do JustMac.app são identificados como **promoção geral**, acessível também a universitários elegíveis. Não é apresentado como desconto exclusivo para estudantes.
 
-Preços e condições mudam. Cada plano mantém sua própria data de verificação; a revisão mais recente é de **22/11/2026**. Consulte as [fontes do catálogo](docs/catalog-sources.md) e confirme a oferta no fornecedor. A versão para os EUA está em [planejamento](docs/expansao-eua.md).
+Preços e condições mudam. Cada plano mantém sua própria data de verificação; a revisão mais recente é de **01/01/2027**. Consulte as [fontes do catálogo](docs/catalog-sources.md) e confirme a oferta no fornecedor. A versão para os EUA está em [planejamento](docs/expansao-eua.md).
 
 > **Em construção, com cuidado.** O catálogo funciona sem conta. Entre com Google ou com e-mail e senha para guardar favoritos e editorias na sua conta. O envio de e-mails de confirmação/recuperação e informações finais de privacidade continuam em preparação. Veja o [estado do projeto](docs/project_state.md).
 
