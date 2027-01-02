@@ -11,7 +11,7 @@ O responsável autorizou a promoção das contas para Main em 23/11/2026. O site
 | Área | Implementado | Limite atual |
 | --- | --- | --- |
 | Identidade | Creme, verde, nome Alba em Fraunces 800, sol e livro | Materiais visuais têm escopo próprio de licença |
-| Catálogo | 12 serviços, 15 opções individuais no Brasil | Revisão contínua de preços e disponibilidade |
+| Catálogo | 13 serviços, 16 opções individuais no Brasil (inclui JustMac.app como promoção geral) | Revisão contínua de preços e disponibilidade |
 | Contas | Google como único acesso social, e-mail/senha com Supabase Auth | Consentimento/retorno completo e SMTP pendem de validação do responsável |
 | Retorno OAuth | Raiz do site público e callback alternativo compatível, com PKCE S256 | Lista de retornos e credenciais são administradas no Supabase |
 | Favoritos e preferências | Vinculados à conta; RLS e salvamento autenticado | Recarregar exige novo login; marcadores legados não são importados |
