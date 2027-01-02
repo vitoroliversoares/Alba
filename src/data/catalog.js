@@ -263,13 +263,13 @@ export const SERVICES = [
     offers: [{
       id: 'justmac-student10', title: 'Código STUDENT10 · 10% em um pagamento', kind: 'discount', scope: 'general',
       summary: 'Promoção geral: o código vale para qualquer pessoa a partir de 18 anos que está aprendendo a programar, sem comprovação de vínculo estudantil. Não é um benefício exclusivo para estudantes.',
-      price: 'A partir de US$ 9 por 1 dia ou US$ 31,50 por 7 dias (MacBook Air M1, já com 10% de desconto), em dólares americanos',
+      price: 'A partir de US$ 9 por 1 dia ou US$ 31,50 por 7 dias (MacBook Air M1, já com 10% de desconto), em dólares americanos, com o imposto da sua localização já incluído',
       renewalPrice: { amount: 35, currency: 'USD', interval: 'week' },
-      eligibility: 'Pessoas a partir de 18 anos que estão aprendendo a programar: na faculdade, em bootcamp ou por conta própria. Não é preciso e-mail .edu nem carteirinha; o pagamento é feito online em USD.',
+      eligibility: 'Pessoas a partir de 18 anos que estão aprendendo a programar: na faculdade, em bootcamp ou por conta própria. Não é preciso e-mail .edu nem carteirinha; o pagamento é feito online em USD. Os Macs ficam na Austrália e o serviço recomenda conexão de 15 Mbps ou mais; as fontes não citam o Brasil de forma direta.',
       renewal: 'Atenção: a renovação automática vem ativada e cobra o preço cheio (no MacBook Air M1, US$ 31,50 por 7 dias renova a US$ 35). Desmarque a renovação automática para pagar uma vez. Uma hora após o fim do aluguel, os arquivos são apagados de forma permanente: envie seu projeto ao GitHub antes.',
       steps: ['Abra a página oficial e escolha o modelo de Mac e o período.', 'Digite o código STUDENT10 no pagamento e confira o valor final em USD.', 'Desmarque a renovação automática se quiser pagar uma vez só e salve seus arquivos antes do fim do aluguel.'],
       officialUrl: 'https://justmac.app/pt/mac-for-students', verifiedAt: VERIFIED_AT,
-      sources: [source('Oferta STUDENT10 e perguntas frequentes', 'https://justmac.app/pt/mac-for-students'), source('Preços em USD', 'https://justmac.app/pt/prices'), source('Termos de aluguel', 'https://justmac.app/en/terms')],
+      sources: [source('Oferta STUDENT10 e perguntas frequentes', 'https://justmac.app/pt/mac-for-students'), source('Preços em USD', 'https://justmac.app/pt/prices'), source('Termos de aluguel', 'https://justmac.app/en/terms'), source('Termos de pagamento, impostos e renovação', 'https://justmac.app/en/payment-terms')],
     }],
   },
 ];
