@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { allModes, filterServices, offerStatus, readFavoriteIds, SERVICES, VERIFIED_AT } from '../src/data/catalog.js';
 
 test('every real offer has official evidence, eligibility, renewal and a verification date', () => {
-  assert.deepEqual(SERVICES.map(s => s.id), ['github', 'google', 'notion', 'canva', 'spotify', 'apple-music', 'microsoft', 'autodesk', 'adobe', 'youtube', 'jetbrains', 'figma']);
+  assert.deepEqual(SERVICES.map(s => s.id), ['github', 'google', 'notion', 'canva', 'spotify', 'apple-music', 'microsoft', 'autodesk', 'adobe', 'youtube', 'jetbrains', 'figma', 'justmac']);
   const domains = {
     github: ['education.github.com', 'docs.github.com'],
     google: ['one.google.com', 'gemini.google', 'support.google.com'],
@@ -14,6 +14,7 @@ test('every real offer has official evidence, eligibility, renewal and a verific
     adobe: ['www.adobe.com'], youtube: ['www.youtube.com', 'support.google.com'],
     jetbrains: ['www.jetbrains.com', 'sales.jetbrains.com'],
     figma: ['www.figma.com', 'help.figma.com', 'forum.figma.com', 'www.rnpmais.rnp.br'],
+    justmac: ['justmac.app'],
   };
   const ids = new Set();
   for (const service of SERVICES) {
@@ -30,7 +31,7 @@ test('every real offer has official evidence, eligibility, renewal and a verific
       }
     }
   }
-  assert.equal(ids.size, 15);
+  assert.equal(ids.size, 16);
 });
 
 test('opening without a category includes every service and preserves explicit category choices', () => {
@@ -92,7 +93,7 @@ test('new plans preserve regional uncertainty, distinct bundles and educational 
   assert(jetbrains.summary.includes('avaliação limitada'));
   assert.equal(SERVICES.some(service => service.id === 'obsidian'), false, 'Unresolved regional candidates stay unpublished');
   for (const service of SERVICES) {
-    const expectedDate = ['adobe', 'youtube', 'jetbrains', 'figma'].includes(service.id) ? '2026-11-22' : '2026-11-20';
+    const expectedDate = service.id === 'justmac' ? '2027-01-01' : ['adobe', 'youtube', 'jetbrains', 'figma'].includes(service.id) ? '2026-11-22' : '2026-11-20';
     assert(service.offers.every(offer => offer.verifiedAt === expectedDate), 'Adding plans must not redate old evidence');
   }
 });
@@ -144,4 +145,15 @@ test('a blocked localStorage getter does not crash catalog rendering', () => {
     if (original) Object.defineProperty(globalThis, 'localStorage', original);
     else delete globalThis.localStorage;
   }
+});
+
+test('JustMac is a general promotion with USD pricing and prominent renewal and deletion warnings', () => {
+  const offer = SERVICES.find(service => service.id === 'justmac').offers[0];
+  assert.equal(offer.kind, 'discount');
+  assert.equal(offer.scope, 'general');
+  assert(offer.summary.includes('Promoção geral') && offer.summary.includes('Não é um benefício exclusivo'));
+  assert(offer.price.includes('US$') && offer.price.includes('dólares'));
+  assert.deepEqual(offer.renewalPrice, { amount: 35, currency: 'USD', interval: 'week' });
+  assert(offer.renewal.startsWith('Atenção: a renovação automática vem ativada') && offer.renewal.includes('apagados'));
+  assert.equal(filterServices({ category: 'estudo', modes: { free: true } }).some(service => service.id === 'justmac'), false);
 });

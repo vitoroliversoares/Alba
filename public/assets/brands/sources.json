@@ -94,5 +94,13 @@
     "retrievedAt": "2026-11-22",
     "treatment": "Original SVG; existing Alba mask and badge",
     "sha256": "86076BE3220FD54D8C4867B81DCB9C560F2D8CDB7047CC8968BD232045D977B6"
+  },
+  {
+    "name": "justmac",
+    "file": "justmac.svg",
+    "source": "https://justmac.app/pt/",
+    "retrievedAt": "2027-01-02",
+    "treatment": "Logo oficial (PNG 1024×1024 fornecido pelo responsável do serviço, mesmas proporções e cores do favicon do site) vetorizado como silhueta de um só caminho, com o círculo vazado, para a máscara CSS da Alba",
+    "sha256": "8E04E4CBB0D68F528A8D00F33361041EC4875744DCA1D19F29B41158656551B8"
   }
 ]
