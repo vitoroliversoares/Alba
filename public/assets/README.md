@@ -23,7 +23,7 @@ Escopo de reutilização e avisos integrais em [Licenças e créditos](../../THI
 
 ## Logos dos serviços
 
-Os 12 vetores em `brands/` vêm de Simple Icons. Microsoft e Adobe usam a versão 11.15.0; Canva usa 14.0.0. URLs específicas, versões, hashes e datas de obtenção estão em `brands/sources.json`; a licença da coleção está em `brands/LICENSE.md`.
+Dos 13 vetores em `brands/`, 12 vêm de Simple Icons e o do JustMac.app foi fornecido pela contribuidora do serviço. Microsoft e Adobe usam a versão 11.15.0; Canva usa 14.0.0. URLs específicas, versões, hashes e datas de obtenção estão em `brands/sources.json`; a licença da coleção está em `brands/LICENSE.md`.
 
 As silhuetas foram preservadas. Cor verde, tamanho e moldura são aplicados em CSS. Os logos aparecem nos itens recolhidos; o conteúdo expandido utiliza ilustrações por categoria. As marcas identificam serviços de terceiros e não significam parceria com a Alba.
 
